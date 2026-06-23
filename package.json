@@ -1,0 +1,16 @@
+{
+  "name": "codealpha-task3-project-manager-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CodeAlpha Task 3 advanced MERN project management tool.",
+  "scripts": {
+    "setup": "npm install && npm run install:all",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "seed": "npm run seed --prefix backend",
+    "start": "npm run start --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
